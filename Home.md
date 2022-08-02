@@ -6,7 +6,7 @@ See the credentialsExample.py
 
 Instructions:
 
-To Install:
+To Install after cloning the repo:
 ```
 python3 -m venv emerge
 source emerge/bin/activate
