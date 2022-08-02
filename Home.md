@@ -12,7 +12,8 @@ python3 -m venv emerge
 source emerge/bin/activate
 pip install --upgrade pip
 pip install -r requirements.txt
-decativate
+deactivate
+
 ```
 
 Edit credentialsExample.py and rename to credentials.py
