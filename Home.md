@@ -15,6 +15,9 @@ pip install -r requirements.txt
 decativate
 ```
 
+Edit credentialsExample.py and rename to credentials.py
+
+
 Run script
 ```
 source emerge/bin/activate
