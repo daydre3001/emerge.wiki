@@ -23,9 +23,11 @@ Run script
 ```
 source emerge/bin/activate
 python3 main.py
+
 ```
 
 After run
 ```
 deactivate
+
 ```
